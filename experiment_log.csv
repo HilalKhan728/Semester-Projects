@@ -1,0 +1,13 @@
+step,date,model,settings,split,metric,score,notes
+3.4,2026-12-30,logreg,features=False,val,f1,0.5896,
+3.4,2026-12-30,logreg,features=True,val,f1,0.587,
+4.1,2026-12-30,dummy,,val,f1,0.0,
+4.6,2026-12-30,numpy,,val,f1,0.5845,
+4.6,2026-12-30,sklearn,,val,f1,0.5896,
+5.2,2026-12-30,logreg,threshold=0.266,val,recall,0.8,
+6.3,2026-12-30,grid,"{'model__C': 10, 'model__class_weight': 'balanced'}",cv,roc_auc,0.8476,
+6.3,2026-12-30,random,"{'model__C': np.float64(2.5293035621301074), 'model__class_weight': 'balanced'}",cv,roc_auc,0.8477,
+9.1,2026-12-30,final,,test,recall,0.7794,
+9.1,2026-12-30,final,,test,precision,0.4944,
+9.1,2026-12-30,final,,test,f1,0.605,
+9.1,2026-12-30,final,,test,roc_auc,0.832,
